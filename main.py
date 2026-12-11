@@ -5,6 +5,8 @@ Writes one short DIY recipe to /output/entry.txt: an original
 Sauvage-inspired formula (bergamot top; Sichuan pepper, lavender and
 star anise heart; ambroxan and vanilla base) with measurable
 proportions, mixing order, maceration, dilution and safety notes.
+Revised after a local run: kept bergamot last in the mixing order
+so the citrus top stays bright through maceration.
 """
 
 import os
